@@ -1,0 +1,29 @@
+# Environment variables
+.env
+.env.*
+
+# Node.js
+node_modules/
+.npm/
+
+# Next.js
+.next/
+out/
+build/
+book-store-web/.next/
+book-store-web/node_modules/
+
+# Go
+book-store-api/main
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
